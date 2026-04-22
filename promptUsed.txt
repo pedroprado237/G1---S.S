@@ -1,0 +1,11 @@
+Para responder a atividade nomeada G1-SS-consulta.pdf, utilize como referencia as apresentações de slide presentes na pasta. 
+Antes de sair desenvolvendo códigos, tenha em mente que vamos usar Python como linguagem, RSA (4096 bits) para a criação de chaves
+e a biblioteca cryptography para criptografia moderna em Python.
+ 
+Tendo isso como contexto, crie um Checklist que abranja tudo oq devemos fazer e crie um .md chamado "PlanoAcao.md" 
+com esse checklist, irei validando junto a você para que possa ir atualizando-o de acordo que formos implementando. 
+Além do mais ao final desse processo, preciso que crie um .md nomeado como "Defesa.md" explicando todos os códigos, tomadas 
+de decisão, tudo de forma detalhada, didática e de fácil entendimento para uma futura defesa dessa implementação.
+
+Lembre-se, devemos organizar as pastas e todos os arquivos que existem dentro da pasta "G1 - SEGURANCA", 
+afinal isso vai ser entregue a um professor e também irá para o GitHub.
